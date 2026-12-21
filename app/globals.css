@@ -100,6 +100,11 @@
   .card::before{
     content:''; position:absolute; inset:0; pointer-events:none; z-index:1; border-radius:3px; overflow:hidden;
   }
+  /* The badge wraps to its own line below ~560px (see .card-top), which needs more
+     than the fixed 320px. Grow there instead of clipping the "click to enter" row off
+     the bottom; the floor keeps the card's proportions everywhere it already fit. */
+  @media (max-width:560px){ .card{ height:auto; min-height:320px; } }
+
   .card-shader{
     position:absolute !important; inset:0; border-radius:3px; overflow:hidden;
     background-image:
@@ -133,7 +138,14 @@
   }
   .card:hover .sheen{ opacity:1; }
 
-  .card-top{ display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:22px; }
+  /* Wraps rather than clips: "Software Product Manager" is wide enough that the badge
+     no longer fits beside the name in a 90vw card, and .card has overflow:hidden, so an
+     unwrapped badge loses its last word. space-between already supplies the desktop gap;
+     column-gap is only the floor that margin-left used to provide. */
+  .card-top{
+    display:flex; justify-content:space-between; align-items:flex-start;
+    flex-wrap:wrap; column-gap:12px; row-gap:10px; margin-bottom:22px;
+  }
   .card-name{
     font-size:35px; font-weight:600; letter-spacing:-0.01em; color:var(--ink);
     text-shadow:0 1px 1px rgba(255,255,255,0.85), 0 -1px 0 rgba(32,29,24,0.14);
@@ -141,7 +153,7 @@
   .badge{
     font-size:12.5px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;
     color:var(--card); background:var(--brass);
-    padding:6px 12px; border-radius:20px; white-space:nowrap; margin-left:12px; margin-top:3px;
+    padding:6px 12px; border-radius:20px; white-space:nowrap; margin-top:3px;
   }
   .card-mid{ font-size:17.5px; line-height:1.6; margin-bottom:auto; }
   /* Same letterpress treatment as .card-name, so the current role reads as the
@@ -289,6 +301,9 @@
     display:grid; grid-template-columns:1fr 1fr; gap:26px;
   }
   @media (max-width:760px){ .bento{ grid-template-columns:1fr; } }
+  /* The lead work card spans both columns: an odd card count would otherwise strand
+     the third one half-width in the 2-col grid. */
+  .proj-card-wide{ grid-column:1 / -1; }
 
   .proj-card{
     background:var(--card); border:1px solid var(--line); border-radius:6px;

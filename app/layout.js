@@ -14,11 +14,11 @@ export const metadata = {
     template: "%s · Keon Lee's Portfolio",
   },
   description:
-    "Chemical engineer turned product manager. Weekflow, Coddle, and real work from Hootsuite and EA.",
+    "Chemical engineer turned software product manager. Shipped work at Tesla, Hootsuite and EA, plus Coddle and Weekflow.",
   openGraph: {
     title: "Keon Lee's Portfolio",
     description:
-      "Chemical engineer turned product manager. Weekflow, Coddle, and real work from Hootsuite and EA.",
+      "Chemical engineer turned software product manager. Shipped work at Tesla, Hootsuite and EA, plus Coddle and Weekflow.",
     url: "https://keonlee.ca",
     siteName: "Keon Lee",
     type: "website",
@@ -27,7 +27,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Keon Lee's Portfolio",
     description:
-      "Chemical engineer turned product manager. Weekflow, Coddle, and real work from Hootsuite and EA.",
+      "Chemical engineer turned software product manager. Shipped work at Tesla, Hootsuite and EA, plus Coddle and Weekflow.",
   },
 };
 

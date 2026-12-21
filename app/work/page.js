@@ -43,7 +43,7 @@ export default function Work() {
       <div className="topbar">
         <div>
           <div className="topbar-name">Keon Lee</div>
-          <div className="topbar-sub mono">Product Manager &middot; Vancouver, BC</div>
+          <div className="topbar-sub mono">Software Product Manager &middot; Vancouver, BC</div>
         </div>
         <div className="topbar-actions">
           <a className="cta-pill cta-pill-primary" href={RESUME_URL} download={RESUME_FILENAME}>
@@ -68,7 +68,7 @@ export default function Work() {
         <div className="intro-text">
           <div className="intro-line">Welcome to my portfolio.</div>
           <div className="positioning-line">
-            Chemical engineer turned product manager. Here&apos;s a mix of what I&apos;ve
+            Chemical engineer turned software product manager. Here&apos;s a mix of what I&apos;ve
             shipped, used, and I&apos;m still building, plus a few passion projects and
             features I think could be sharper. Pick one and I&apos;ll walk you through the
             thinking, since understanding the real tradeoffs underneath a feature is what
@@ -115,20 +115,21 @@ export default function Work() {
 
       <div className="exp-strip">
         <div className="exp-strip-label mono">Experience</div>
-        {/* Tesla sits outside the metric grid on purpose: the work is still in flight,
-            so there's no settled number to put next to it yet. */}
+        {/* Tesla sits outside the metric grid on purpose: fourteen projects don't
+            reduce to the single number the grid below is built for. The card in Work
+            carries the results. */}
         <div className="current-strip">
           <span className="current-badge mono">Current</span>
           <span className="current-co">Tesla</span>
           <span className="current-role">
-            Product Engineer Intern &middot; IT Applications Engineering &middot; vehicle
-            ordering experience &middot; Fremont, CA
+            Product Engineer Intern &middot; Vehicle Configurator and Inventory
+            &middot; Fremont, CA
           </span>
           <span className="current-when mono">Aug &ndash; Dec 2026</span>
           <span className="current-focus">
-            Reducing cancel-and-reorder rates on express checkout, where email and
-            account mismatches block returning customers and employees from applying
-            loyalty and internal benefits. Currently scoped to wallet IDs.
+            Shipped 14 projects across tesla.com&apos;s configurator and inventory
+            platforms, coordinating 65+ people across Sales, Legal, Design, Engineering,
+            Tax, Billing and Ops.
           </span>
         </div>
         <div className="exp-row">
@@ -163,87 +164,57 @@ export default function Work() {
         </div>
       </div>
 
-      <div className="exp-strip-label mono">Projects</div>
-      <div className="bento">
-        <Link href="/case/weekflow" className="proj-card" aria-label="Read Weekflow case study">
-          <div className="frame">
-            <div className="frame-chrome">
-              <span className="dot" /><span className="dot" /><span className="dot" />
-              <span className="frame-url mono">weekflow-delta.vercel.app</span>
-            </div>
-            <div className="frame-viewport" data-embed-w="1440" data-embed-h="900">
-              <div className="frame-loading mono">loading preview&hellip;</div>
-              <iframe
-                src="https://weekflow-delta.vercel.app"
-                loading="lazy"
-                title="Weekflow live preview"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            </div>
-          </div>
-          <div className="proj-head">
-            <div className="proj-name">Weekflow</div>
-            <div className="proj-tag">Solo &middot; Live</div>
-          </div>
-          <div className="proj-desc">
-            Notion and Google Calendar both miss the same thing: they never connect
-            planning time to reflecting on it. Weekflow closes that loop, with real AI
-            summaries underneath.
-          </div>
-          <div className="pills">
-            <span className="pill">Next.js</span>
-            <span className="pill">Claude API</span>
-            <span className="pill">Mixpanel-style metrics</span>
-          </div>
-          <div className="cta-row">
-            <span className="metric-mini">North star: Weekly Active Planning</span>
-            <span className="cta-link">Read case study &rarr;</span>
-          </div>
-        </Link>
-
-        <Link href="/case/coddle" className="proj-card" aria-label="Read Coddle case study">
-          <div className="frame">
-            <div className="frame-chrome">
-              <span className="dot" /><span className="dot" /><span className="dot" />
-              <span className="frame-url mono">coddle.app</span>
-            </div>
-            <div className="frame-viewport" data-embed-w="1440" data-embed-h="900">
-              <div className="frame-loading mono">loading preview&hellip;</div>
-              <iframe
-                src="https://www.coddle.app"
-                loading="lazy"
-                title="Coddle live preview"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            </div>
-          </div>
-          <div className="proj-head">
-            <div className="proj-name">Coddle</div>
-            <div className="proj-tag">Co&#8209;founded &middot; Closed Beta</div>
-          </div>
-          <div className="proj-desc">
-            An iOS app that turns what&apos;s in your fridge into AI-generated recipes,
-            then guides you through cooking them. Co-founded with Eddi. Pending Apple
-            review.
-          </div>
-          <div className="pills">
-            <span className="pill">Expo / RN</span>
-            <span className="pill">Claude Haiku + Sonnet</span>
-            <span className="pill">Postgres</span>
-          </div>
-          <div className="cta-row">
-            <span className="metric-mini">Stage: Closed Beta, 15 external users</span>
-            <span className="cta-link">Read case study &rarr;</span>
-          </div>
-        </Link>
-      </div>
-
-      <div className="exp-strip-label mono" style={{ marginTop: 52 }}>Deep Dives</div>
+      <div className="exp-strip-label mono">Work</div>
       <div className="positioning-line" style={{ marginBottom: 24 }}>
-        Two pieces of real work from Hootsuite and EA. Same honesty standard as the
-        projects above, illustrative funnel reconstructions, real confirmed metrics.
+        Internship work from Tesla, Hootsuite and EA. Same honesty standard throughout:
+        illustrative funnel reconstructions where the underlying data is private, real
+        confirmed metrics where it is not, and the results that did not land stated as
+        plainly as the ones that did.
       </div>
       <div className="bento">
+        <Link href="/case/tesla" className="proj-card proj-card-wide" aria-label="Read Tesla case study">
+          <div className="frame">
+            <div className="frame-chrome">
+              <span className="dot" /><span className="dot" /><span className="dot" />
+              <span className="frame-url mono">tesla.com/inventory</span>
+            </div>
+            <div className="brand-preview">
+              <div className="brand-mark-col">
+                <div className="brand-mark">Configurator</div>
+                <div className="brand-x">&times;</div>
+                <div className="brand-mark brand-mark-alt">Tesla</div>
+              </div>
+              <div className="anim-funnel" aria-hidden="true">
+                <div className="af-bar" style={{ "--w": "100%", "--d": "0s" }} />
+                <div className="af-bar" style={{ "--w": "86%", "--d": "0.15s" }} />
+                <div className="af-bar" style={{ "--w": "25%", "--d": "0.3s" }} />
+              </div>
+              <div className="anim-caption mono">14 projects &middot; configurator + inventory</div>
+            </div>
+          </div>
+          <div className="proj-head">
+            <div className="proj-name">Tesla</div>
+            <div className="proj-tag">Product Engineer Intern &middot; Configurator &amp; Inventory</div>
+          </div>
+          <div className="proj-desc">
+            Shipped 14 projects across tesla.com&apos;s configurator and inventory platforms,
+            coordinating 65+ people across Sales, Legal, Design, Engineering, Tax, Billing and
+            Ops. Two LATAM launches that moved, one P1 experiment that came back null.
+          </div>
+          <div className="pills">
+            <span className="pill">Checkout</span>
+            <span className="pill">Configurator</span>
+            <span className="pill">Inventory</span>
+            <span className="pill">LATAM</span>
+            <span className="pill">Experimentation</span>
+            <span className="pill">Cross-functional</span>
+          </div>
+          <div className="cta-row">
+            <span className="metric-mini">6x cash orders in 10 days, 1 in 4 callbacks converted</span>
+            <span className="cta-link">Read case study &rarr;</span>
+          </div>
+        </Link>
+
         <Link href="/case/hootsuite" className="proj-card" aria-label="Read Hootsuite case study">
           <div className="frame">
             <div className="frame-chrome">
@@ -325,6 +296,81 @@ export default function Work() {
           </div>
           <div className="cta-row">
             <span className="metric-mini">+7pts vs North Star, 10% checkout revenue</span>
+            <span className="cta-link">Read case study &rarr;</span>
+          </div>
+        </Link>
+      </div>
+
+      <div className="exp-strip-label mono" style={{ marginTop: 52 }}>Side projects</div>
+      <div className="bento">
+        <Link href="/case/coddle" className="proj-card" aria-label="Read Coddle case study">
+          <div className="frame">
+            <div className="frame-chrome">
+              <span className="dot" /><span className="dot" /><span className="dot" />
+              <span className="frame-url mono">coddle.app</span>
+            </div>
+            <div className="frame-viewport" data-embed-w="1440" data-embed-h="900">
+              <div className="frame-loading mono">loading preview&hellip;</div>
+              <iframe
+                src="https://www.coddle.app"
+                loading="lazy"
+                title="Coddle live preview"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+          </div>
+          <div className="proj-head">
+            <div className="proj-name">Coddle</div>
+            <div className="proj-tag">Co&#8209;founded &middot; Closed Beta</div>
+          </div>
+          <div className="proj-desc">
+            An iOS app that turns what&apos;s in your fridge into AI-generated recipes,
+            then guides you through cooking them. Co-founded with Eddi. Pending Apple
+            review.
+          </div>
+          <div className="pills">
+            <span className="pill">Expo / RN</span>
+            <span className="pill">Claude Haiku + Sonnet</span>
+            <span className="pill">Postgres</span>
+          </div>
+          <div className="cta-row">
+            <span className="metric-mini">Stage: Closed Beta, 15 external users</span>
+            <span className="cta-link">Read case study &rarr;</span>
+          </div>
+        </Link>
+
+        <Link href="/case/weekflow" className="proj-card" aria-label="Read Weekflow case study">
+          <div className="frame">
+            <div className="frame-chrome">
+              <span className="dot" /><span className="dot" /><span className="dot" />
+              <span className="frame-url mono">weekflow-delta.vercel.app</span>
+            </div>
+            <div className="frame-viewport" data-embed-w="1440" data-embed-h="900">
+              <div className="frame-loading mono">loading preview&hellip;</div>
+              <iframe
+                src="https://weekflow-delta.vercel.app"
+                loading="lazy"
+                title="Weekflow live preview"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+          </div>
+          <div className="proj-head">
+            <div className="proj-name">Weekflow</div>
+            <div className="proj-tag">Solo &middot; Live</div>
+          </div>
+          <div className="proj-desc">
+            Notion and Google Calendar both miss the same thing: they never connect
+            planning time to reflecting on it. Weekflow closes that loop, with real AI
+            summaries underneath.
+          </div>
+          <div className="pills">
+            <span className="pill">Next.js</span>
+            <span className="pill">Claude API</span>
+            <span className="pill">Mixpanel-style metrics</span>
+          </div>
+          <div className="cta-row">
+            <span className="metric-mini">North star: Weekly Active Planning</span>
             <span className="cta-link">Read case study &rarr;</span>
           </div>
         </Link>
