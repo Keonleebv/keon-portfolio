@@ -87,7 +87,7 @@ export default function Landing() {
             <div className="card-mid">
               <div className="l1">Product Engineer Intern @ Tesla</div>
               <div className="l2">Prev @ Hootsuite &middot; EA &middot; Suncor &middot; Deloitte</div>
-              <div className="l2">Co&#8209;founder, Coddle &middot; B.A.Sc Chem Eng, UBC</div>
+              <div className="l2">B.A.Sc Chemical Engineering, UBC</div>
             </div>
             <div className="card-bottom">
               <div className="left mono">Vancouver, BC</div>
