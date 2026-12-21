@@ -72,7 +72,7 @@ export default function Landing() {
             ref={cardRef}
             role="button"
             tabIndex={0}
-            aria-label="Enter portfolio: Keon Lee, Software Product Engineer Intern"
+            aria-label="Enter portfolio: Keon Lee, Product Manager"
             onMouseMove={handleMouseMove}
             onMouseLeave={handleMouseLeave}
             onClick={enterPortfolio}
@@ -82,10 +82,10 @@ export default function Landing() {
             <div className="sheen" ref={sheenRef} />
             <div className="card-top">
               <div className="card-name serif">Keon Lee</div>
-              <div className="badge mono">Software Product Engineer Intern</div>
+              <div className="badge mono">Product Manager</div>
             </div>
             <div className="card-mid">
-              <div className="l1">Product Engineer Intern @ Tesla</div>
+              <div className="l1">Software Product Engineer Intern @ Tesla</div>
               <div className="l2">Prev @ Hootsuite &middot; EA &middot; Suncor &middot; Deloitte</div>
               <div className="l2">B.A.Sc Chemical Engineering, UBC</div>
             </div>

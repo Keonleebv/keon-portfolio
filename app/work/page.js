@@ -122,7 +122,7 @@ export default function Work() {
           <span className="current-badge mono">Current</span>
           <span className="current-co">Tesla</span>
           <span className="current-role">
-            Product Engineer Intern &middot; Vehicle Configurator and Inventory
+            Software Product Engineer Intern &middot; Vehicle Configurator and Inventory
             &middot; Fremont, CA
           </span>
           <span className="current-when mono">Aug &ndash; Dec 2026</span>
@@ -194,7 +194,7 @@ export default function Work() {
           </div>
           <div className="proj-head">
             <div className="proj-name">Tesla</div>
-            <div className="proj-tag">Product Engineer Intern &middot; Configurator &amp; Inventory</div>
+            <div className="proj-tag">Software Product Engineer Intern &middot; Configurator &amp; Inventory</div>
           </div>
           <div className="proj-desc">
             Shipped 14 projects across tesla.com&apos;s configurator and inventory platforms,
