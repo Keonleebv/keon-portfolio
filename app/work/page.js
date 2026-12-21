@@ -43,7 +43,7 @@ export default function Work() {
       <div className="topbar">
         <div>
           <div className="topbar-name">Keon Lee</div>
-          <div className="topbar-sub mono">Software Product Manager &middot; Vancouver, BC</div>
+          <div className="topbar-sub mono">Product Manager &middot; Vancouver, BC</div>
         </div>
         <div className="topbar-actions">
           <a className="cta-pill cta-pill-primary" href={RESUME_URL} download={RESUME_FILENAME}>

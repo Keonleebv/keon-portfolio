@@ -155,6 +155,10 @@
     color:var(--card); background:var(--brass);
     padding:6px 12px; border-radius:20px; white-space:nowrap; margin-top:3px;
   }
+  /* Below ~440px the badge is wider than the card's inner width and would clip at the
+     card edge (nowrap + overflow:hidden). Allowing it to break lets it run to two lines
+     only when it actually has to; above this it stays a single-line pill. */
+  @media (max-width:440px){ .badge{ white-space:normal; text-align:center; } }
   .card-mid{ font-size:17.5px; line-height:1.6; margin-bottom:auto; }
   /* Same letterpress treatment as .card-name, so the current role reads as the
      headline of the block and the history below it sits back. */
